@@ -1,0 +1,297 @@
+.student-profile-page {
+    min-height: 100vh;
+    background: #f8fafc;
+    color: #0f172a;
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.profile-header {
+    height: 76px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0f172a;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-box {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.profile-back {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-back:hover {
+    color: #2563eb;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.student-profile-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 70px 25px 90px;
+}
+
+.profile-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.profile-heading span {
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.profile-heading h1 {
+    margin: 14px 0;
+    font-size: 46px;
+    letter-spacing: -2px;
+}
+
+.profile-heading p {
+    margin: 0;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.student-profile-card {
+    padding: 40px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.07);
+}
+
+.profile-section {
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-section h2 {
+    margin: 0 0 22px;
+    font-size: 20px;
+}
+
+/* =========================
+   FIELDS
+========================= */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.profile-field {
+    margin-bottom: 20px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.profile-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-field input,
+.profile-field select,
+.profile-field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    background: white;
+    color: #0f172a;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.profile-field input:focus,
+.profile-field select:focus,
+.profile-field textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.profile-field input:disabled {
+    background: #f8fafc;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+.profile-field textarea {
+    resize: vertical;
+}
+
+.bio-field {
+    margin-bottom: 0;
+}
+
+/* =========================
+   MESSAGES
+========================= */
+
+.profile-message {
+    padding: 13px 15px;
+    margin-bottom: 22px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.profile-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+.profile-success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #15803d;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.profile-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.profile-cancel {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-cancel:hover {
+    color: #2563eb;
+}
+
+.profile-save {
+    border: none;
+    border-radius: 9px;
+    padding: 14px 22px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.profile-save:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.profile-loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    color: #64748b;
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .profile-header {
+        padding: 0 5%;
+    }
+
+    .profile-back {
+        display: none;
+    }
+
+    .student-profile-main {
+        padding: 50px 15px;
+    }
+
+    .profile-heading h1 {
+        font-size: 36px;
+    }
+
+    .student-profile-card {
+        padding: 25px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .profile-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .profile-save {
+        width: 100%;
+    }
+
+    .profile-cancel {
+        text-align: center;
+    }
+}

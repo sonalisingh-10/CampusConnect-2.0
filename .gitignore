@@ -1,0 +1,36 @@
+# Java / Spring Boot
+target/
+*.class
+*.log
+hs_err_pid*
+
+# React / Node.js
+node_modules/
+dist/
+build/
+
+# IDE Configuration
+.idea/
+.vscode/
+*.iml
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+*.pem
+*.key
+
+# Local API Testing Files
+test-api.http
+http-client.private.env.json
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak

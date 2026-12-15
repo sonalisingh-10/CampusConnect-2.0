@@ -1,0 +1,456 @@
+.college-courses-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+/* NAVBAR */
+
+.college-courses-navbar {
+    height: 72px;
+    padding: 0 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.college-courses-navbar h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.college-courses-navbar span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.college-courses-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.back-dashboard-btn,
+.courses-logout-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.courses-logout-btn {
+    background: #111827;
+    color: #ffffff;
+    border-color: #111827;
+}
+
+.back-dashboard-btn:hover {
+    background: #f3f4f6;
+}
+
+.courses-logout-btn:hover {
+    opacity: 0.9;
+}
+
+/* MAIN */
+
+.college-courses-content {
+    max-width: 1200px;
+    margin: auto;
+
+    padding: 45px 30px;
+}
+
+/* HEADER */
+
+.college-courses-header {
+    margin-bottom: 30px;
+}
+
+.college-courses-header p {
+    margin: 0 0 8px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    color: #6366f1;
+}
+
+.college-courses-header h1 {
+    margin: 0 0 10px;
+    font-size: 34px;
+}
+
+.college-courses-header span {
+    color: #6b7280;
+    font-size: 15px;
+}
+
+/* MESSAGES */
+
+.courses-success-message,
+.courses-error-message {
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.courses-success-message {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+}
+
+.courses-error-message {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+/* ADD COURSE */
+
+.add-course-section {
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    padding: 30px;
+
+    margin-bottom: 40px;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.section-title p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.add-course-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+
+    padding: 12px 14px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #6366f1;
+}
+
+.course-form-actions {
+    grid-column: 1 / -1;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+.add-course-btn {
+    border: none;
+
+    background: #4f46e5;
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.add-course-btn:hover {
+    background: #4338ca;
+}
+
+.add-course-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* COURSE LIST */
+
+.courses-list-section {
+    margin-bottom: 50px;
+}
+
+.courses-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+}
+
+.courses-list-header h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+.courses-list-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.refresh-courses-btn {
+    border: 1px solid #d1d5db;
+
+    background: #ffffff;
+
+    padding: 10px 16px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+.refresh-courses-btn:hover {
+    background: #f9fafb;
+}
+
+/* LOADING */
+
+.courses-loading {
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    color: #6b7280;
+}
+
+/* EMPTY */
+
+.no-courses {
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+
+    padding: 55px 20px;
+
+    text-align: center;
+}
+
+.no-courses div {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.no-courses h3 {
+    margin: 0 0 8px;
+}
+
+.no-courses p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* GRID */
+
+.courses-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+/* COURSE CARD */
+
+.college-course-card {
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    padding: 24px;
+
+    transition:
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+.college-course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.course-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.course-icon {
+    font-size: 30px !important;
+}
+
+.course-id {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.college-course-card h3 {
+    margin: 0 0 10px;
+
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.course-description {
+    color: #6b7280;
+
+    line-height: 1.6;
+
+    font-size: 14px;
+
+    min-height: 66px;
+
+    margin-bottom: 20px;
+}
+
+.course-details {
+    border-top: 1px solid #f0f0f0;
+
+    padding-top: 17px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.course-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.course-details strong {
+    font-size: 12px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.course-details span {
+    font-size: 14px;
+    color: #374151;
+}
+
+.course-college-name {
+    margin-top: 18px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #f0f0f0;
+
+    font-size: 13px;
+
+    color: #4b5563;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .college-courses-navbar {
+        padding: 0 18px;
+    }
+
+    .add-course-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width,
+    .course-form-actions {
+        grid-column: auto;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .college-courses-content {
+        padding: 30px 18px;
+    }
+
+    .college-courses-header h1 {
+        font-size: 27px;
+    }
+}
