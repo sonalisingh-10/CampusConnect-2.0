@@ -1,0 +1,2 @@
+# Exclude frontend from GitHub language statistics
+campusconnect-frontend/** linguist-detectable=false
